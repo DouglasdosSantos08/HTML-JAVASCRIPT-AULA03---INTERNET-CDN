@@ -1,0 +1,44 @@
+<html lang="pt-BR" class="transition-colors duration-300">
+
+<link rel="stylesheet" href="style.css">
+
+<head>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+</head>
+
+
+<nav class="aba-superior">
+        <a href="Internet.html" class="botao-voltar">⬅ Voltar para a Home</a>
+        <div class="logo">DARK MODE</div>
+
+    </nav>
+
+
+<body
+    class="min-h-screen flex items-center justify-center bg-white 
+    text-black dark:bg-gray-900 font-sans">
+    <div class="text-center space-y-6 p-6">
+        <h1 class="text-3xl font-bold dark:text-white">Mudar Para Dark Mode</h1>
+        <p class="text-lg  dark:text-white">Clique ao botão a baixo para ir para Dark Mode!</p>
+        <button id="toggleBtn"
+            class="px-6 py-3 bg-blue-600 text-white rounded-lg
+             shadow hover:bg-blue-800 transition-colors duration-300">
+            Alternar Tema
+        </button>
+    </div>
+
+    <script src="scriptDark.js"></script>
+
+
+    
+</body>
+
+</html>

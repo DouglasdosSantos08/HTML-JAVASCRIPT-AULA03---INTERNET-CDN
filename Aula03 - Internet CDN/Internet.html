@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claro - Planos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+</head>
+
+
+
+
+
+<body class="bg-[url('fundo.jpg')] bg-fixed bg-cover font-sans text-white dark:bg-[url('FundoDark.png')]">
+
+
+    
+    <header class="bg-white p-4 flex justify-center md:justify-start dark:bg-gray-900">
+        <img src="LogoClaro.png" alt="Logo Claro" class="h-16 md:h-24 w-auto object-contain">
+    </header>
+
+    <nav class="bg-slate-800 p-4 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto flex items-center justify-between md:justify-start">
+
+            <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+
+            <ul id="menu" class="hidden md:flex items-center space-x-8">
+                <li class="font-bold text-red-600 hover:text-blue-400 transition">
+                    <a href="#planos">PLANOS</a>
+                </li>
+                <li><button id="toggleBtn">Dark Mode</button></li>
+                <li><a href="#contato" class="hover:underline">Contato / Assistência</a></li>
+            </ul>
+        </div>
+
+        <!-- MENU DO BURGUER -->
+        <ul id="mobileMenu" class="hidden flex-col mt-4 space-y-2 md:hidden">
+            <li><a href="#planos" class="block p-2 bg-red-600 rounded">PLANOS</a></li>
+            <li><button onclick="dark()" class="w-full block p-2 bg-red-600 rounded text-start">Dark Mode</button></li>
+            <li><a href="#contato" class="block p-2 bg-red-500 rounded">Contato / Assistência</a></li>
+        </ul>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-4 py-10">
+
+        <section class="mb-16">
+            <h1 class="text-3xl font-bold mb-6 border-b-2 border-white-600 inline-block">Sobre</h1>
+            <p class="text-lg md:text-xl leading-relaxed text-justify bg-gray-800/40 p-6 rounded-xl backdrop-blur-sm dark:bg-black/30">
+                A Claro consolidou sua posição como uma das maiores potências de telecomunicações no Brasil ao integrar
+                a infraestrutura robusta da Embratel e a liderança em TV a cabo da antiga NET. Hoje, a operadora se
+                destaca principalmente pela entrega de alta performance, sendo frequentemente reconhecida em testes de
+                mercado como a rede móvel mais rápida do país, impulsionada pela expansão agressiva de sua tecnologia
+                5G+.
+                <br><br>
+                A marca foca estrategicamente no conceito de convergência, incentivando o uso de combos que integram
+                planos de celular, internet fixa e TV, o que permite ao usuário gerenciar todos os seus serviços
+                digitais em uma única fatura com benefícios exclusivos e maior custo-benefício.
+            </p>
+        </section>
+
+
+        <!-- Estrutura dos Planos -->
+        <section id="planos">
+            <h1 class="text-2xl font-bold text-center mb-10 uppercase tracking-widest">Nossos Planos</h1>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div
+                    class="group flex flex-col items-center bg-gray-900/80 p-4 rounded-2xl border border-gray-700 hover:border-red-500 transition shadow-2xl">
+                    <div class="dark:bg-black bg-white p-4 rounded-xl w-full h-48 flex items-center justify-center overflow-hidden">
+                        <img src="Claro30GB.png" alt="Plano 30GB"
+                            class="object-contain max-h-full group-hover:scale-110 transition duration-300">
+                    </div>
+                    <div class="mt-6 text-center">
+                        <p class="text-gray-400 text-xs uppercase font-bold tracking-tighter">A partir de</p>
+                        <h3 class="text-4xl font-black">R$ 49,90<span class="text-base font-light">/mês</span></h3>
+                    </div>
+                </div>
+
+                <div
+                    class="group flex flex-col items-center bg-gray-900/80 p-4 rounded-2xl border border-gray-700 hover:border-red-500 transition shadow-2xl">
+                    <div class="dark:bg-black bg-white p-4 rounded-xl w-full h-48 flex items-center justify-center overflow-hidden">
+                        <img src="Claro60GB.png" alt="Plano 60GB"
+                            class="object-contain max-h-full group-hover:scale-110 transition duration-300">
+                    </div>
+                    <div class="mt-6 text-center">
+                        <p class="text-gray-400 text-xs uppercase font-bold tracking-tighter">A partir de</p>
+                        <h3 class="text-4xl font-black">R$ 69,90<span class="text-base font-light">/mês</span></h3>
+                    </div>
+                </div>
+
+                <div
+                    class="group flex flex-col items-center bg-gray-900/80 p-4 rounded-2xl border border-gray-700 hover:border-red-500 transition shadow-2xl">
+                    <div class="dark:bg-black bg-white p-4 rounded-xl w-full h-48 flex items-center justify-center overflow-hidden">
+                        <img src="Claro300GB.png" alt="Plano 300GB"
+                            class="object-contain max-h-full group-hover:scale-110 transition duration-300">
+                    </div>
+                    <div class="mt-6 text-center">
+                        <p class="text-gray-400 text-xs uppercase font-bold tracking-tighter">A partir de</p>
+                        <h3 class="text-4xl font-black">R$ 129,90<span class="text-base font-light">/mês</span></h3>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Estrutura do comprar plano -->
+    <footer class="dark:bg-gray-700 bg-red-600 mt-20 py-16 px-6 flex flex-col items-center text-center">
+        <h2 class="text-2xl md:text-xl font-black mb-4 dark:text-black">A rede móvel mais rápida do Brasil.</h2>
+        <p class="text-lg md:text-xl mb-8 max-w-2xl opacity-90 dark:text-black ">Combine Wi-Fi 6 com o 5G da Claro e voe na navegação.
+        </p>
+
+        <button
+            class="dark:bg-black bg-white text-red-600 px-10 py-4 rounded-full font-bold text-x hover:bg-gray-100 transition-all shadow-xl active:scale-95 mb-10">
+            Comprar plano
+        </button>
+
+        <br>
+        <br>
+        <h2 class="text-1xl md:text-xl font-black mb-4 dark:text-black">chame para suporte</h2>
+
+
+
+        <!-- CONTATO CLARO -->
+        <a href="https://wa.me/seunumerodetelefone" target="_blank" rel="noopener"
+            class="hover:scale-125 transition-transform">
+            <section id="contato">
+
+                <img src="whatsAppPng.png" alt="WhatsApp" class="h-12 w-12 drop-shadow-lg">
+        </a>
+    </footer>
+    </section>
+
+
+    <script src="scriptBurguer.js"></script>
+    <script src="scriptDark.js"></script>
+
+
+</body>
+
+</html>
